@@ -1,0 +1,12 @@
+*.png
+**/.DS_Store
+*.html
+apple-llm-test
+auto_rubric
+changeis
+coloring_book
+experiments
+farql
+server.py
+sim
+timesheet-game.html
